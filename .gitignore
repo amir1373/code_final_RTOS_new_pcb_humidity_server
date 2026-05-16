@@ -1,0 +1,69 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and local workspace files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# STM32CubeIDE / Eclipse generated state
+.metadata/
+.settings/
+.recommenders/
+Debug/
+Release/
+build/
+cmake-build-*/
+
+# IAR Embedded Workbench generated output
+**/Obj/
+**/List/
+**/Exe/
+**/BrowseInfo/
+**/*.dep
+**/*.pbd
+**/*.pbi
+**/*.pbi.*
+**/*.browse
+**/*.map
+**/*.lst
+**/*.o
+**/*.out
+**/*.sim
+
+# Compiler and firmware binaries
+*.elf
+*.bin
+*.hex
+*.axf
+*.srec
+*.su
+*.d
+
+# Logs and temporary debug captures
+*.log
+LiveWatch.log
+setting_*.log
+data_*.log
+
+# Archives and local binary drops
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# Office lock/temp files and local spreadsheets
+~$*
+*.tmp
+*.bak
+
+# Python helper caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/

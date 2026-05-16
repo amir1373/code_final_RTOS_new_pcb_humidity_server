@@ -1,0 +1,15 @@
+"H:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\arm\bin\armproc.dll" 
+
+"H:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\arm\bin\armstlink2.dll" 
+
+"I:\electronics\faraz\teleswitch\Final_PCB\code_final_pcb\sensor_node_sample\test_temp_rs485\test_rs485\EWARM\test_rs485\Exe\test_rs485.out" 
+
+--plugin "H:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\arm\bin\armbat.dll" 
+
+--device_macro "H:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\arm\config\debugger\ST\STM32F0xx.dmac" 
+
+--flash_loader "H:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\arm\config\flashloader\ST\FlashSTM32F03xx4.board" 
+
+
+
+
